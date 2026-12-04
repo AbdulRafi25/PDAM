@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="sambung-kembali">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#118ab2"/><stop offset="1" stop-color="#06d6a0"/></linearGradient></defs>
+  <rect width="600" height="400" fill="url(#g)"/>
+  <g fill="#fff" fill-opacity=".14">
+    <path d="M60 60c18 26 26 40 26 52a26 26 0 0 1-52 0c0-12 8-26 26-52z"/>
+    <path d="M530 280c14 20 20 30 20 40a20 20 0 0 1-40 0c0-10 6-20 20-40z"/>
+    <circle cx="520" cy="70" r="46"/><circle cx="90" cy="320" r="34"/></g>
+    <path d="M0 330 Q150 280 300 330 T600 330 V400 H0Z" fill="#fff" fill-opacity=".16"/>
+    <path d="M0 360 Q150 320 300 360 T600 360 V400 H0Z" fill="#fff" fill-opacity=".22"/>
+  <circle cx="300" cy="190" r="92" fill="#fff" fill-opacity=".22"/>
+  <svg x="240" y="130" width="120" height="120" viewBox="0 0 16 16" fill="#fff">
+  <path d="M11.534 7h3.932a.25.25 0 0 1 .192.41l-1.966 2.36a.25.25 0 0 1-.384 0l-1.966-2.36a.25.25 0 0 1 .192-.41m-11 2h3.932a.25.25 0 0 0 .192-.41L2.692 6.23a.25.25 0 0 0-.384 0L.342 8.59A.25.25 0 0 0 .534 9"/>
+  <path fill-rule="evenodd" d="M8 3c-1.552 0-2.94.707-3.857 1.818a.5.5 0 1 1-.771-.636A6.002 6.002 0 0 1 13.917 7H12.9A5 5 0 0 0 8 3M3.1 9a5.002 5.002 0 0 0 8.757 2.182.5.5 0 1 1 .771.636A6.002 6.002 0 0 1 2.083 9z"/>
+</svg>
+</svg>
